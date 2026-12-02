@@ -1,5 +1,12 @@
 # GLM-5.3-Flash APEX-FOLD, Round 3.9 (QTIP HYB W16)
 
+## Model versions
+
+| Version | What to use |
+| --- | --- |
+| **R4.0** | Higher-fidelity mixed-precision build. See the [R4.0 measurements](docs/R40.md) and [standalone runtime](runtime/r40/README.md). |
+| **R3.9 W16** | Original 2-bit build. The following guide documents R3.9. [Hugging Face weights](https://huggingface.co/Tvene88/GLM-5.3-Flash-QTIP-W16-Uncensored/tree/main). |
+
 > **In one line:** [QTIP](https://arxiv.org/abs/2406.11235) showed that trellis-coded 2-bit weights run fast when the model fits in GPU memory. APEX-FOLD makes them run fast when it doesn't: the routed experts live in system RAM (most of them pinned), stream over PCIe, and run on the GPU straight from their compressed code.
 
 **APEX-FOLD is a compression and execution method developed in this project for running a mixture-of-experts model
